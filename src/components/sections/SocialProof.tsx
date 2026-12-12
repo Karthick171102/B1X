@@ -1,21 +1,28 @@
 import { Reveal } from "../ui/Reveal";
 import { Parallax } from "../ui/Parallax";
-import { TargetIcon } from "../ui/Icons";
+import { TargetIcon, Chart, Users, Shield } from "../ui/Icons";
 
-const CLUBS = [
-  "North Ridge",
-  "Pune Rifle Club",
-  "Coastal Trap",
-  "Capital Shooting",
-  "Deccan Shooters",
-  "Kochi Range",
-];
-
-const STATS: Array<[string, string]> = [
-  ["12,400+", "Series logged this season"],
-  ["38", "Clubs across 11 states"],
-  ["4.8 / 5", "Average athlete rating"],
-  ["Under 1 min", "To log a full series"],
+const PILLARS = [
+  {
+    icon: TargetIcon,
+    title: "Session Tracking",
+    body: "Log scores series-by-series with equipment details and conditions. Every session is stored, searchable, and comparable.",
+  },
+  {
+    icon: Chart,
+    title: "Performance Analytics",
+    body: "Trend charts, personal bests, and discipline breakdowns. B1X Pro unlocks a full analytics dashboard.",
+  },
+  {
+    icon: Users,
+    title: "Club Management",
+    body: "Join your club, track your membership, check in via QR code, and stay updated on club activities.",
+  },
+  {
+    icon: Shield,
+    title: "Community",
+    body: "Follow athletes and clubs, share training highlights, and stay connected with your shooting community.",
+  },
 ];
 
 export function SocialProof() {
@@ -42,64 +49,59 @@ export function SocialProof() {
               id="proof-title"
               className="text-[0.6875rem] font-medium uppercase tracking-[0.2em] text-muted"
             >
-              On the range
+              Built for the sport
             </h2>
           </div>
         </Reveal>
 
-        <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-8">
-          <Reveal className="lg:col-span-7 lg:pr-10" variant="left">
-            <figure>
-              <TargetIcon
-                size={26}
-                className="text-accent"
-                aria-hidden="true"
-              />
-              <blockquote className="mt-6 font-display text-[clamp(1.9rem,3.6vw,3rem)] font-medium uppercase leading-[1.02] tracking-[-0.005em] text-paper">
-                “I stopped keeping scores in my head. Seeing all six series
-                side by side showed me exactly where I was giving away points.”
-              </blockquote>
-              <figcaption className="mt-6 text-xs leading-relaxed text-faint">
-                <span className="text-paper-dim">Arjun R.</span> · 50m Rifle 3P
-                · Bengaluru
-              </figcaption>
-            </figure>
+        <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-end lg:gap-8">
+          <Reveal className="lg:col-span-7">
+            <p className="display-md max-w-[14ch] text-paper">
+              Built for competitive shooters.
+            </p>
           </Reveal>
-
-          <Reveal className="lg:col-span-5" delay={80} variant="right">
-            <dl className="grid h-full grid-cols-2 gap-px overflow-hidden rounded-sm border border-line bg-line">
-              {STATS.map(([value, label]) => (
-                <div
-                  key={label}
-                  className="group bg-surface px-5 py-6 transition-colors duration-200 hover:bg-surface-2 sm:px-6"
-                >
-                  <dt className="font-display text-[2rem] font-semibold leading-none text-paper tnum transition-colors duration-200 group-hover:text-accent">
-                    {value}
-                  </dt>
-                  <dd className="mt-2.5 text-[0.625rem] uppercase leading-relaxed tracking-[0.1em] text-faint">
-                    {label}
-                  </dd>
-                </div>
-              ))}
-            </dl>
+          <Reveal className="lg:col-span-5" delay={70} variant="right">
+            <p className="lead max-w-md">
+              Not adapted from a generic sports app — designed from the ground up
+              for shooting sports.
+            </p>
           </Reveal>
         </div>
 
-        <Reveal className="mt-12 lg:mt-16">
-          <div className="flex flex-col gap-5 border-t border-line pt-6 sm:flex-row sm:items-center sm:justify-between">
-            <p className="text-[0.5625rem] uppercase tracking-[0.2em] text-faint">
-              Clubs already logging on B1X
-            </p>
-            <ul className="flex flex-wrap items-center gap-x-6 gap-y-3 lg:gap-x-9">
-              {CLUBS.map((club) => (
-                <li
-                  key={club}
-                  className="font-display text-base font-medium uppercase tracking-[0.12em] text-faint transition-colors duration-200 hover:text-paper"
-                >
-                  {club}
-                </li>
-              ))}
-            </ul>
+        <div className="mt-12 grid grid-cols-1 gap-px overflow-hidden rounded-sm border border-line bg-line sm:grid-cols-2 xl:grid-cols-4">
+          {PILLARS.map(({ icon: Icon, title, body }, index) => (
+            <Reveal key={title} delay={index * 45} className="h-full">
+              <article className="group flex h-full flex-col bg-surface p-6 transition-colors duration-200 hover:bg-surface-2 sm:p-7">
+                <div className="flex h-10 w-10 items-center justify-center rounded-sm border border-line bg-ink-2 text-accent transition-colors duration-200 group-hover:border-accent/30 group-hover:bg-accent/8">
+                  <Icon size={18} />
+                </div>
+                <h3 className="mt-6 font-display text-[1.45rem] font-medium uppercase leading-none tracking-wide text-paper">
+                  {title}
+                </h3>
+                <p className="mt-3 text-sm leading-relaxed text-muted">{body}</p>
+              </article>
+            </Reveal>
+          ))}
+        </div>
+
+        <Reveal className="mt-8">
+          <div className="flex flex-wrap items-center gap-x-6 gap-y-3 border-t border-line pt-5 text-[0.6875rem] uppercase tracking-[0.12em] text-faint">
+            <span className="flex items-center gap-2">
+              <span className="h-1 w-1 rounded-full bg-accent" aria-hidden="true" />
+              Free to download
+            </span>
+            <span className="flex items-center gap-2">
+              <span className="h-1 w-1 rounded-full bg-accent" aria-hidden="true" />
+              No credit card needed
+            </span>
+            <span className="flex items-center gap-2">
+              <span className="h-1 w-1 rounded-full bg-accent" aria-hidden="true" />
+              iOS &amp; Android
+            </span>
+            <span className="flex items-center gap-2">
+              <span className="h-1 w-1 rounded-full bg-accent" aria-hidden="true" />
+              Built for the sport
+            </span>
           </div>
         </Reveal>
       </div>

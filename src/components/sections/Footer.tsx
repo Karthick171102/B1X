@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { Logo } from "../ui/Logo";
 import { StoreBadges } from "../ui/StoreBadges";
 import { Parallax } from "../ui/Parallax";
@@ -8,22 +9,22 @@ const FOOTER_LINKS = [
   {
     label: "Support",
     description: "FAQs, contact and account help.",
-    href: "https://b1xshooting.com/support",
+    href: "/support",
   },
   {
     label: "Privacy",
     description: "What we collect, and why.",
-    href: "https://b1xshooting.com/privacy",
+    href: "/privacy",
   },
   {
     label: "Terms",
     description: "The rules for using B1X.",
-    href: "https://b1xshooting.com/terms",
+    href: "/terms",
   },
   {
     label: "Delete Account",
     description: "Remove your account and data.",
-    href: "https://b1xshooting.com/delete-account",
+    href: "/delete-account",
   },
 ];
 
@@ -45,7 +46,7 @@ export function Footer() {
         <div className="grid grid-cols-1 gap-10 py-14 lg:grid-cols-12 lg:gap-8 lg:py-20">
           <Reveal className="lg:col-span-5">
             <a
-              href="#top"
+              href="/#top"
               className="inline-flex min-h-11 items-center"
             >
               <Logo className="h-12" />
@@ -70,10 +71,7 @@ export function Footer() {
               <ul className="grid grid-cols-1 gap-x-8 sm:grid-cols-2">
                 {FOOTER_LINKS.map((link) => (
                   <li key={link.label}>
-                    <a
-                      href={link.href}
-                      className="group flex min-h-11 items-start justify-between gap-4 border-t border-line py-4 transition-colors duration-200 hover:border-line-strong"
-                    >
+                    <Link to={link.href} className="group flex min-h-11 items-start justify-between gap-4 border-t border-line py-4 transition-colors duration-200 hover:border-line-strong">
                       <span>
                         <span className="block font-display text-lg font-medium uppercase tracking-wide text-paper transition-colors duration-200 group-hover:text-accent">
                           {link.label}
@@ -86,7 +84,7 @@ export function Footer() {
                         size={15}
                         className="mt-1.5 shrink-0 text-faint transition-all duration-200 group-hover:translate-x-1 group-hover:text-accent"
                       />
-                    </a>
+                    </Link>
                   </li>
                 ))}
               </ul>
@@ -104,7 +102,7 @@ export function Footer() {
           </p>
 
           <a
-            href="#top"
+            href="/#top"
             className="inline-flex min-h-11 items-center gap-1.5 text-[0.625rem] uppercase tracking-[0.1em] text-muted transition-colors hover:text-paper"
           >
             Back to top

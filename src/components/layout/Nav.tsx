@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { Logo } from "../ui/Logo";
 import { StoreBadges } from "../ui/StoreBadges";
-import { LiquidMetalAnchor } from "../ui/LiquidMetalButton";
 import {
   ArrowRight,
   Close,
@@ -156,7 +155,7 @@ export function Nav() {
           }`}
         >
           <a
-            href="#top"
+            href="/#top"
             className="group inline-flex min-h-11 items-center"
           >
             <Logo
@@ -186,7 +185,7 @@ export function Nav() {
                       ref={(node) => {
                         linkRefs.current[link.id] = node;
                       }}
-                      href={`#${link.id}`}
+                      href={`/#${link.id}`}
                       aria-current={isActive ? "true" : undefined}
                       className={`nav-link relative z-10 flex min-h-11 min-w-11 items-center justify-center px-4 text-[0.6875rem] font-medium uppercase tracking-[0.12em] transition-colors duration-200 ${
                         isActive
@@ -205,30 +204,20 @@ export function Nav() {
 
           <div className="flex items-center gap-2">
             <div className="hidden sm:block">
-              <LiquidMetalAnchor
-                href="#download"
-                size="sm"
-                borderWidth={3}
-                icon={
-                  <Download
-                    size={15}
-                    className="transition-transform duration-200 group-hover:translate-y-0.5"
-                  />
-                }
-                metalConfig={{
-                  colorBack: "#7f8a96",
-                  colorTint: "#d7eefc",
-                  speed: 0.35,
-                  repetition: 4,
-                  distortion: 0.12,
-                }}
+              <a
+                href="/#download"
+                className="btn btn-primary btn-sheen group min-h-11 px-4"
               >
                 Download
-              </LiquidMetalAnchor>
+                <Download
+                  size={14}
+                  className="transition-transform duration-200 group-hover:translate-y-0.5"
+                />
+              </a>
             </div>
             <div className="sm:hidden">
               <a
-                href="#download"
+                href="/#download"
                 aria-label="Download the B1X app"
                 className="flex h-11 w-11 items-center justify-center rounded-sm border border-paper/15 bg-paper text-ink transition-transform duration-200 active:translate-y-px"
               >
@@ -277,7 +266,7 @@ export function Nav() {
 
           <div className="shell-wide relative flex h-[72px] shrink-0 items-center justify-between">
             <a
-              href="#top"
+              href="/#top"
               onClick={closeMenu}
               className="inline-flex min-h-11 items-center"
             >
@@ -309,7 +298,7 @@ export function Nav() {
                   style={menuDelay(index)}
                 >
                   <a
-                    href={`#${link.id}`}
+                    href={`/#${link.id}`}
                     onClick={closeMenu}
                     aria-current={active === link.id ? "true" : undefined}
                     className="group flex min-h-[72px] items-center justify-between gap-4 py-3"
@@ -344,7 +333,7 @@ export function Nav() {
               style={menuDelay(MOBILE_LINKS.length)}
             >
               <a
-                href="#download"
+                href="/#download"
                 onClick={closeMenu}
                 className="btn btn-primary btn-sheen w-full"
               >
