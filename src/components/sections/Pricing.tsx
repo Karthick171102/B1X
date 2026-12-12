@@ -122,7 +122,7 @@ export function Pricing() {
     <section
       id="pricing"
       aria-labelledby="pricing-title"
-      className="theme-light relative overflow-hidden border-t border-line bg-ink py-20 sm:py-24 lg:py-32"
+      className="relative overflow-hidden border-t border-line bg-ink py-20 sm:py-24 lg:py-32"
     >
       <Parallax
         speed={0.06}

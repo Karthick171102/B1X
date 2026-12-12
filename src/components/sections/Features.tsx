@@ -110,7 +110,7 @@ export function Features() {
     <section
       id="features"
       aria-labelledby="features-title"
-      className="relative overflow-hidden bg-ink py-20 sm:py-24 lg:py-32"
+      className="theme-light relative overflow-hidden border-t border-line bg-ink py-20 sm:py-24 lg:py-32"
     >
       <Parallax
         speed={0.045}

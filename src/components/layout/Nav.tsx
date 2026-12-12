@@ -133,10 +133,10 @@ export function Nav() {
   return (
     <>
       <header
-        className={`fixed inset-x-0 top-0 z-50 transition-[background-color,border-color] duration-200 ${
+        className={`fixed inset-x-0 top-0 z-50 transition-[background-color,border-color,box-shadow,backdrop-filter] duration-300 ${
           scrolled
-            ? "border-b border-line bg-ink"
-            : "bg-gradient-to-b from-ink via-ink/75 to-transparent"
+            ? "border-b border-line/70 bg-ink/72 shadow-[0_8px_32px_rgba(0,0,0,0.18)] backdrop-blur-xl backdrop-saturate-150"
+            : "border-b border-white/[0.06] bg-ink/30 backdrop-blur-md backdrop-saturate-125"
         }`}
       >
         <div

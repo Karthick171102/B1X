@@ -8,7 +8,7 @@ export function FinalCta() {
     <section
       id="download"
       aria-labelledby="download-title"
-      className="relative overflow-hidden border-t border-line bg-ink py-20 sm:py-24 lg:py-32"
+      className="theme-light relative overflow-hidden border-t border-line bg-ink py-20 sm:py-24 lg:py-32"
     >
       <div className="shell relative">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-center lg:gap-8">

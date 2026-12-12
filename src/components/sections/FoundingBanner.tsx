@@ -54,10 +54,10 @@ export function FoundingBanner() {
       ref={sectionRef}
       id="founding"
       aria-labelledby="founding-title"
-      className="relative overflow-hidden border-t border-line bg-ink py-14 sm:py-16 lg:py-20"
+      className="theme-light relative overflow-hidden border-t border-line bg-ink py-14 sm:py-16 lg:py-20"
     >
       <div className="shell">
-        <div className="tick-corners relative overflow-hidden rounded-sm border border-line bg-[linear-gradient(120deg,rgba(28,140,231,0.08),transparent_38%),#0d1218] p-6 sm:p-9 lg:p-12">
+        <div className="tick-corners relative overflow-hidden rounded-sm border border-line bg-[linear-gradient(120deg,rgba(28,140,231,0.08),transparent_38%),var(--color-surface)] p-6 sm:p-9 lg:p-12">
           <Parallax
             speed={0.035}
             className="pointer-events-none absolute -right-48 -top-40 w-[44rem] opacity-[0.07]"

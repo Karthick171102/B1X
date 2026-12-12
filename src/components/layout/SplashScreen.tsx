@@ -62,18 +62,18 @@ export function SplashScreen({ onDone }: SplashScreenProps) {
     >
       <div className="absolute inset-0">
         <Aurora
-          colorStops={["#1c8ce7", "#6cb9f6", "#0d5c9c"]}
+          colorStops={["#0d5c9c", "#6cb9f6", "#1c8ce7"]}
           amplitude={1}
-          blend={0.55}
+          blend={0.5}
           height={0.45}
           speed={1}
-          glow={0.7}
+          glow={0.6}
           scale={1}
           brightness={1}
-          layers={2}
+          layers={1}
           direction="top"
           opacity={1}
-          mouseInteraction={!reduced}
+          mouseInteraction
           intro
           lightMode={false}
         />
@@ -91,10 +91,7 @@ export function SplashScreen({ onDone }: SplashScreenProps) {
 
       <div className="relative flex h-full flex-col items-center justify-center px-6">
         <div className="flex flex-col items-center">
-          <p className="text-[0.625rem] font-semibold uppercase tracking-[0.28em] text-[#a2b0be]">
-            B1X Shooting
-          </p>
-          <div className="mt-6">
+          <div>
             <Logo className="h-12 sm:h-14" />
           </div>
           <p className="mt-5 font-display text-[clamp(1.5rem,3.5vw,2.5rem)] font-medium uppercase leading-none tracking-[0.08em] text-[#f1f6fb]/90">

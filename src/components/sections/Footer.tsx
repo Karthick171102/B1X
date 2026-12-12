@@ -33,7 +33,7 @@ export function Footer() {
     <footer
       id="footer"
       aria-label="Site footer"
-      className="theme-light relative overflow-hidden border-t border-line bg-ink-2"
+      className="relative overflow-hidden border-t border-line bg-ink-2"
     >
       <Parallax
         speed={0.04}

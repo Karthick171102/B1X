@@ -29,7 +29,7 @@ export function SocialProof() {
   return (
     <section
       aria-labelledby="proof-title"
-      className="theme-light relative overflow-hidden border-t border-line bg-ink py-16 sm:py-20 lg:py-24"
+      className="relative overflow-hidden border-t border-line bg-ink py-16 sm:py-20 lg:py-24"
     >
       <Parallax
         speed={0.045}

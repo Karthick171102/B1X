@@ -115,7 +115,7 @@ export function ValueSplit() {
     <section
       id="athletes"
       aria-labelledby="value-title"
-      className="theme-light relative overflow-hidden border-t border-line bg-ink py-20 sm:py-24 lg:py-32"
+      className="relative overflow-hidden border-t border-line bg-ink py-20 sm:py-24 lg:py-32"
     >
       <div
         className="range-grid pointer-events-none absolute inset-0 opacity-50"

@@ -32,8 +32,8 @@ export function Globe({ className }: { className?: string }) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const pointerInteracting = useRef<number | null>(null);
   const pointerMovement = useRef(0);
-  // Center on India / Chennai (lon ~80E)
-  const phiRef = useRef(5.1);
+  // Center on India / Chennai
+  const phiRef = useRef(1.8);
   const widthRef = useRef(0);
   const reduced = usePrefersReducedMotion();
 
@@ -56,9 +56,10 @@ export function Globe({ className }: { className?: string }) {
       height: width * 2,
       onRender: (state: Record<string, number>) => {
         if (!pointerInteracting.current && !reduced) phi += 0.003;
-        // Keep focus around India/Chennai while allowing a gentle drift.
-        const base = phiRef.current + Math.sin(phi * 0.35) * 0.18;
+        // Gentle oscillation around India/Chennai (no full-world drift).
+        const base = phiRef.current + Math.sin(phi * 0.8) * 0.22;
         state.phi = base + pointerMovement.current;
+        state.theta = 0.18;
         state.width = width * 2;
         state.height = width * 2;
       },
