@@ -16,17 +16,17 @@ import {
 
 const NAV_LINKS = [
   { id: "athletes", label: "Athletes" },
-  { id: "clubs", label: "Clubs" },
+  { id: "founding", label: "Clubs" },
   { id: "pricing", label: "Pricing" },
 ];
 
-const SPY_IDS = ["athletes", "clubs", "pricing", "founding"];
+const SPY_IDS = ["athletes", "features", "pricing", "founding"];
 
 const MOBILE_LINKS = [
   { id: "athletes", label: "Athletes", index: "01" },
-  { id: "clubs", label: "Clubs", index: "02" },
-  { id: "features", label: "How it works", index: "03" },
-  { id: "pricing", label: "Pricing", index: "04" },
+  { id: "features", label: "How it works", index: "02" },
+  { id: "pricing", label: "Pricing", index: "03" },
+  { id: "founding", label: "Clubs", index: "04" },
 ];
 
 const menuDelay = (index: number) =>

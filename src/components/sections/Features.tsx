@@ -4,7 +4,6 @@ import { Parallax } from "../ui/Parallax";
 import { SectionHeading } from "../ui/SectionHeading";
 import { Check, Offline } from "../ui/Icons";
 import { PhoneShot } from "../mockups/PhoneShot";
-import { ClubDashboardPhone } from "../mockups/ClubDashboardPhone";
 import homeShot from "../../assets/app/home.webp";
 import sessionSummaryShot from "../../assets/app/session-summary.webp";
 import timerListShot from "../../assets/app/timer-list.webp";
@@ -131,9 +130,8 @@ export function Features() {
           </Reveal>
           <Reveal className="lg:col-span-4 lg:pb-2" delay={80} variant="right">
             <p className="lead max-w-sm">
-              No dashboards for the sake of dashboards. Four views that map to a
-              real range day: the home screen, the series summary, the timer and
-              the club office.
+              No dashboards for the sake of dashboards. Three views that map to a
+              real range day: the home screen, the series summary and the timer.
             </p>
           </Reveal>
         </div>
@@ -212,23 +210,7 @@ export function Features() {
             }
           />
 
-          <FeatureRow
-            id="clubs"
-            index="04"
-            eyebrow="Club · Range control"
-            title="Run the range without the paperwork."
-            body="See who's booked, who's checked in and which bays are free before you open the gates. Members, fees and match entries stay in step — without a single paper register."
-            bullets={[
-              "Live bay and slot availability across every range",
-              "Member records, memberships and renewals",
-              "Fee collection with instant digital receipts",
-              "Role-based access for coaches and range staff",
-            ]}
-            plan="B1X Clubs · founding programme"
-            label="Club dashboard feature"
-            reverse
-            visual={<ClubDashboardPhone />}
-          />
+
         </div>
 
         <Reveal className="mt-14 border-t border-line pt-6">
