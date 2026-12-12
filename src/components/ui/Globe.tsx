@@ -10,7 +10,7 @@ type GlobeOptions = COBEOptions & {
 const GLOBE_CONFIG: Omit<GlobeOptions, "width" | "height" | "onRender"> = {
   devicePixelRatio: 2,
   phi: 0,
-  theta: 0.2,
+  theta: 0.18,
   dark: 1,
   diffuse: 1.2,
   mapSamples: 16000,
@@ -32,7 +32,8 @@ export function Globe({ className }: { className?: string }) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const pointerInteracting = useRef<number | null>(null);
   const pointerMovement = useRef(0);
-  const phiRef = useRef(4.2);
+  // Center on India / Chennai (lon ~80E)
+  const phiRef = useRef(5.1);
   const widthRef = useRef(0);
   const reduced = usePrefersReducedMotion();
 
@@ -55,7 +56,9 @@ export function Globe({ className }: { className?: string }) {
       height: width * 2,
       onRender: (state: Record<string, number>) => {
         if (!pointerInteracting.current && !reduced) phi += 0.003;
-        state.phi = phi + pointerMovement.current;
+        // Keep focus around India/Chennai while allowing a gentle drift.
+        const base = phiRef.current + Math.sin(phi * 0.35) * 0.18;
+        state.phi = base + pointerMovement.current;
         state.width = width * 2;
         state.height = width * 2;
       },
