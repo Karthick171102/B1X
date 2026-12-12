@@ -68,14 +68,6 @@ export function SplashScreen({ onDone }: SplashScreenProps) {
           height={0.45}
           speed={1}
           glow={0.6}
-          scale={1}
-          brightness={1}
-          layers={1}
-          direction="top"
-          opacity={1}
-          mouseInteraction
-          intro
-          lightMode={false}
         />
       </div>
 

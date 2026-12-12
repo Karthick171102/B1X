@@ -135,8 +135,8 @@ export function Nav() {
       <header
         className={`fixed inset-x-0 top-0 z-50 transition-[background-color,border-color,box-shadow,backdrop-filter] duration-300 ${
           scrolled
-            ? "border-b border-line/70 bg-ink/72 shadow-[0_8px_32px_rgba(0,0,0,0.18)] backdrop-blur-xl backdrop-saturate-150"
-            : "border-b border-white/[0.06] bg-ink/30 backdrop-blur-md backdrop-saturate-125"
+            ? "border-b border-white/10 bg-[#0a0e13]/72 shadow-[0_8px_32px_rgba(0,0,0,0.22)] backdrop-blur-xl backdrop-saturate-150"
+            : "border-b border-white/10 bg-[#0a0e13]/58 shadow-[0_4px_24px_rgba(0,0,0,0.10)] backdrop-blur-xl backdrop-saturate-150"
         }`}
       >
         <div
